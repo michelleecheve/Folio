@@ -1,0 +1,330 @@
+{
+  "app": {
+    "name": "Fólio",
+    "tagline": "Tu portafolio de empresas, organizado y vivo"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "goals": "Goals",
+    "tasks": "Tareas",
+    "finance": "Finanzas",
+    "crm": "CRM",
+    "inventory": "Inventario",
+    "marketing": "Marketing",
+    "team": "Equipo",
+    "capacitacion": "Capacitación",
+    "manifestacion": "Manifestación",
+    "newStartup": "+ Nuevo startup",
+    "settings": "Ajustes",
+    "maestro": "El Maestro IA"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "register": "Crear cuenta",
+    "logout": "Cerrar sesión",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "resetPassword": "Restablecer contraseña",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "orContinueWith": "O continúa con",
+    "emailSent": "Revisa tu correo — te enviamos el enlace para restablecer tu contraseña.",
+    "registerSuccess": "Cuenta creada. Revisa tu correo para confirmar tu cuenta.",
+    "invalidCredentials": "Correo o contraseña incorrectos.",
+    "emailRequired": "Ingresa tu correo electrónico.",
+    "passwordMinLength": "La contraseña debe tener al menos 8 caracteres.",
+    "nameRequired": "Ingresa tu nombre."
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Bienvenido a Fólio",
+      "subtitle": "Tu mentor de negocios personal, disponible 24/7.",
+      "description": "El Maestro te guiará desde $0 hasta tus primeros ingresos con un plan hecho a tu medida.",
+      "start": "Comenzar mi plan"
+    },
+    "situacion": {
+      "title": "Cuéntame sobre ti",
+      "nombre": "¿Cómo te llamas?",
+      "edad": "¿Cuántos años tienes?",
+      "pais": "¿En qué país vives?",
+      "trabajoActual": "¿Tienes trabajo o estudias actualmente?",
+      "dineroDisponible": "¿Cuánto dinero tienes disponible para invertir?",
+      "presionFinanciera": "¿Sientes presión financiera ahora mismo?"
+    },
+    "rutina": {
+      "title": "Tu rutina real",
+      "horaDespierta": "¿A qué hora te despiertas normalmente?",
+      "horarioLibre": "¿En qué horario tienes tiempo libre?",
+      "horasDia": "¿Cuántas horas al día puedes dedicar a tu negocio?",
+      "finesDesemana": "¿Puedes trabajar fines de semana?"
+    },
+    "meta": {
+      "title": "Tu meta de ingresos",
+      "cuantoGanar": "¿Cuánto quieres ganar por mes?",
+      "paraCuando": "¿Para cuándo lo necesitas?",
+      "reemplazaTrabajo": "¿Esto reemplazaría tu trabajo actual?",
+      "sinIngresosIniciales": "¿Estás dispuesto a no ganar nada los primeros 30-60 días?"
+    },
+    "habilidades": {
+      "title": "Tus habilidades y recursos",
+      "queSabes": "¿Qué sabes hacer bien?",
+      "equipoHerramientas": "¿Qué equipo o herramientas tienes?",
+      "redesContactos": "¿Tienes una red de contactos?",
+      "intentosPrevios": "¿Has intentado emprender antes?"
+    },
+    "tipoNegocio": {
+      "title": "Tu tipo de negocio",
+      "digitalFisico": "¿Digital o físico?",
+      "productosServicios": "¿Productos o servicios?",
+      "soloEquipo": "¿Solo o con equipo?",
+      "tieneIdea": "¿Ya tienes una idea o necesitas ayuda para encontrar una?"
+    },
+    "resultado": {
+      "title": "Tu plan personalizado",
+      "perfilEmprendedor": "Tu perfil de emprendedor",
+      "metaRecalibrada": "Tu meta recalibrada",
+      "startupRecomendado": "Startup recomendado",
+      "roadmap": "Roadmap de 90 días",
+      "primerasTareas": "Tus primeras 3 tareas",
+      "comenzar": "¡Comenzar mi aventura!"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "ingresosTotal": "Ingresos totales del mes",
+    "tareasPendientes": "Tareas pendientes hoy",
+    "streakActual": "Racha actual",
+    "rachaManifestacion": "Racha de manifestación",
+    "proyeccionGlobal": "Proyección global",
+    "alertasActivas": "Alertas activas",
+    "healthScore": "Health Score",
+    "misStartups": "Mis startups",
+    "nuevoStartup": "Nuevo startup"
+  },
+  "goals": {
+    "title": "Goals & Roadmap",
+    "nuevaMeta": "Nueva meta",
+    "fases": {
+      "fundacion": "Fundación",
+      "primeros_ingresos": "Primeros Ingresos",
+      "sistemas": "Sistemas",
+      "escala": "Escala"
+    },
+    "tipoMeta": {
+      "grande": "Meta grande",
+      "mensual": "Mensual",
+      "semanal": "Semanal"
+    },
+    "campos": {
+      "que": "¿Qué quieres lograr?",
+      "como": "¿Cómo lo medirás?",
+      "fecha": "Fecha límite",
+      "porQue": "¿Por qué es importante?",
+      "progreso": "% de avance"
+    }
+  },
+  "tasks": {
+    "title": "Tareas del día",
+    "generarTareas": "Generar tareas con IA",
+    "streak": "{{days}} días de racha",
+    "tipos": {
+      "comercial": "Comercial",
+      "construccion": "Construcción",
+      "contenido": "Contenido",
+      "administracion": "Administración",
+      "aprendizaje": "Aprendizaje",
+      "estudio": "Estudio"
+    },
+    "dificultad": {
+      "facil": "Fácil",
+      "medio": "Medio",
+      "dificil": "Difícil"
+    },
+    "completadas": "{{done}} de {{total}} completadas",
+    "sinTareas": "No hay tareas para hoy. ¿Pedimos al Maestro que las genere?"
+  },
+  "finance": {
+    "title": "Finanzas",
+    "nuevoMovimiento": "Nuevo movimiento",
+    "ingresos": "Ingresos",
+    "gastos": "Gastos",
+    "ganancia": "Ganancia neta",
+    "margen": "Margen",
+    "runway": "Runway",
+    "runwayMeses": "{{meses}} meses",
+    "tipos": {
+      "ingreso": "Ingreso",
+      "gasto": "Gasto"
+    },
+    "categorias": {
+      "ventas": "Ventas",
+      "servicios": "Servicios",
+      "otros_ingresos": "Otros ingresos",
+      "marketing": "Marketing",
+      "herramientas": "Herramientas y software",
+      "nomina": "Nómina",
+      "capacitacion": "Capacitación",
+      "inventario": "Inventario",
+      "oficina": "Oficina",
+      "impuestos": "Impuestos",
+      "otros_gastos": "Otros gastos"
+    }
+  },
+  "crm": {
+    "title": "CRM",
+    "nuevoLead": "Nuevo lead",
+    "pipeline": {
+      "leadFrio": "Lead frío",
+      "contactado": "Contactado",
+      "interesado": "Interesado",
+      "propuestaEnviada": "Propuesta enviada",
+      "cliente": "Cliente ✅"
+    },
+    "alertas": {
+      "sinMovimiento": "Sin movimiento {{dias}} días",
+      "propuestaSinRespuesta": "Propuesta sin respuesta {{dias}} días",
+      "sinCompraReciente": "Sin compra reciente"
+    }
+  },
+  "inventory": {
+    "title": "Inventario",
+    "nuevoProducto": "Nuevo producto",
+    "tipos": {
+      "fisico": "Físico",
+      "digital": "Digital",
+      "servicio": "Servicio"
+    },
+    "alertas": {
+      "stockBajo": "Stock bajo",
+      "sinMovimiento": "Sin movimiento 30+ días",
+      "margenNegativo": "Margen negativo",
+      "productoEstrella": "Producto estrella ⭐"
+    }
+  },
+  "marketing": {
+    "title": "Marketing",
+    "nuevoPost": "Nuevo post",
+    "nuevaCampana": "Nueva campaña",
+    "canales": {
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "linkedin": "LinkedIn",
+      "facebook": "Facebook",
+      "twitter": "Twitter/X",
+      "youtube": "YouTube",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "google_ads": "Google Ads"
+    }
+  },
+  "team": {
+    "title": "Equipo",
+    "nuevoMiembro": "Nuevo miembro",
+    "roles": {
+      "empleado": "Empleado",
+      "freelancer": "Freelancer",
+      "socio": "Socio"
+    },
+    "permisos": {
+      "soloTareas": "Solo tareas",
+      "moduloCompleto": "Módulo completo",
+      "todoStartup": "Todo el startup",
+      "accesoTotal": "Acceso total"
+    }
+  },
+  "capacitacion": {
+    "title": "Capacitación",
+    "nuevoCurso": "Nuevo curso",
+    "estados": {
+      "planeado": "Planeado",
+      "en_progreso": "En progreso",
+      "completado": "Completado",
+      "abandonado": "Abandonado"
+    },
+    "habilidades": {
+      "ventas": "Ventas",
+      "diseno": "Diseño",
+      "programacion": "Programación",
+      "marketing": "Marketing",
+      "finanzas": "Finanzas",
+      "liderazgo": "Liderazgo",
+      "productividad": "Productividad",
+      "otro": "Otro"
+    },
+    "inversionEducativa": "Inversión educativa",
+    "roiEstimado": "ROI estimado",
+    "cursosActivos": "Cursos activos",
+    "sinCursos": "Aún no tienes cursos registrados. ¿Qué quieres aprender?"
+  },
+  "manifestacion": {
+    "title": "Manifestación",
+    "afirmacionDel": "Afirmación del día",
+    "loAfimoHoy": "Lo afirmo hoy ✓",
+    "saltar": "Saltar por hoy",
+    "rachaActual": "Racha actual",
+    "rachaManifestacion": "{{dias}} días manifestando",
+    "nuevaAfirmacion": "Nueva afirmación",
+    "generarConIA": "Generar con IA",
+    "categorias": {
+      "dinero": "Dinero y abundancia",
+      "determinacion": "Determinación y disciplina",
+      "exito": "Éxito del negocio",
+      "mentalidad": "Mentalidad de crecimiento",
+      "enfoque": "Enfoque y claridad",
+      "personalizada": "Personalizada"
+    },
+    "promptDiario": "¿Listo para manifestar tu éxito de hoy?",
+    "sinAfirmaciones": "No hay afirmaciones activas. Agrega una o pídele al Maestro que genere una para ti."
+  },
+  "maestro": {
+    "title": "El Maestro",
+    "placeholder": "Escríbele al Maestro...",
+    "creditosRestantes": "{{restantes}} créditos restantes",
+    "creditosAgotados": "Créditos agotados. Se renuevan el día 1 del próximo mes.",
+    "pensando": "El Maestro está analizando..."
+  },
+  "planes": {
+    "free": "Free",
+    "pro": "Pro",
+    "ceo": "CEO",
+    "actualizar": "Actualizar plan"
+  },
+  "startup": {
+    "nuevo": "Nuevo startup",
+    "nombre": "Nombre del startup",
+    "tipo": "Tipo",
+    "descripcion": "Descripción",
+    "metaIngresos": "Meta de ingresos",
+    "fechaMeta": "Fecha límite",
+    "digital": "Digital",
+    "fisico": "Físico"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "confirm": "Confirmar",
+    "back": "Volver",
+    "search": "Buscar...",
+    "noResults": "Sin resultados",
+    "seeAll": "Ver todo",
+    "close": "Cerrar",
+    "add": "Agregar",
+    "create": "Crear",
+    "update": "Actualizar",
+    "required": "Campo requerido",
+    "optional": "Opcional",
+    "yes": "Sí",
+    "no": "No",
+    "days": "días",
+    "months": "meses",
+    "of": "de",
+    "currency": "Moneda",
+    "language": "Idioma",
+    "errorGeneral": "Algo salió mal. Intenta de nuevo."
+  }
+}

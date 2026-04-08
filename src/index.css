@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #FFFFFF;
+  --color-bg-secondary: #F7F7F5;
+  --color-border: #E8E8E4;
+  --color-text: #1A1A1A;
+  --color-text-muted: #7A7A72;
+  --color-accent: #1A1A1A;
+  --color-success: #3DB87A;
+  --color-warning: #F5A623;
+  --color-danger: #E5534B;
+
+  --font-heading: 'Fraunces', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+*,
+*::before,
+*::after {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sidebar responsive — mobile: oculto por defecto, desktop: siempre visible */
+.sidebar-base {
+  transform: translateX(-100%);
+  transition: transform 0.2s ease;
+}
+
+.sidebar-open {
+  transform: translateX(0) !important;
+}
+
+@media (min-width: 768px) {
+  .sidebar-base {
+    transform: translateX(0) !important;
+  }
+}

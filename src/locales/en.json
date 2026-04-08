@@ -1,0 +1,330 @@
+{
+  "app": {
+    "name": "Fólio",
+    "tagline": "Your business portfolio, organized and alive"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "goals": "Goals",
+    "tasks": "Tasks",
+    "finance": "Finance",
+    "crm": "CRM",
+    "inventory": "Inventory",
+    "marketing": "Marketing",
+    "team": "Team",
+    "capacitacion": "Training",
+    "manifestacion": "Manifestation",
+    "newStartup": "+ New startup",
+    "settings": "Settings",
+    "maestro": "The Maestro AI"
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Create account",
+    "logout": "Sign out",
+    "email": "Email address",
+    "password": "Password",
+    "name": "Full name",
+    "forgotPassword": "Forgot your password?",
+    "resetPassword": "Reset password",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "orContinueWith": "Or continue with",
+    "emailSent": "Check your email — we sent you a link to reset your password.",
+    "registerSuccess": "Account created. Check your email to confirm your account.",
+    "invalidCredentials": "Incorrect email or password.",
+    "emailRequired": "Enter your email address.",
+    "passwordMinLength": "Password must be at least 8 characters.",
+    "nameRequired": "Enter your name."
+  },
+  "onboarding": {
+    "welcome": {
+      "title": "Welcome to Fólio",
+      "subtitle": "Your personal business mentor, available 24/7.",
+      "description": "The Maestro will guide you from $0 to your first income with a plan built just for you.",
+      "start": "Start my plan"
+    },
+    "situacion": {
+      "title": "Tell me about yourself",
+      "nombre": "What's your name?",
+      "edad": "How old are you?",
+      "pais": "What country do you live in?",
+      "trabajoActual": "Do you currently have a job or study?",
+      "dineroDisponible": "How much money do you have available to invest?",
+      "presionFinanciera": "Are you feeling financial pressure right now?"
+    },
+    "rutina": {
+      "title": "Your real routine",
+      "horaDespierta": "What time do you normally wake up?",
+      "horarioLibre": "When do you have free time?",
+      "horasDia": "How many hours a day can you dedicate to your business?",
+      "finesDesemana": "Can you work on weekends?"
+    },
+    "meta": {
+      "title": "Your income goal",
+      "cuantoGanar": "How much do you want to earn per month?",
+      "paraCuando": "By when do you need it?",
+      "reemplazaTrabajo": "Would this replace your current job?",
+      "sinIngresosIniciales": "Are you okay with not earning anything the first 30-60 days?"
+    },
+    "habilidades": {
+      "title": "Your skills and resources",
+      "queSabes": "What are you good at?",
+      "equipoHerramientas": "What equipment or tools do you have?",
+      "redesContactos": "Do you have a network of contacts?",
+      "intentosPrevios": "Have you tried to start a business before?"
+    },
+    "tipoNegocio": {
+      "title": "Your type of business",
+      "digitalFisico": "Digital or physical?",
+      "productosServicios": "Products or services?",
+      "soloEquipo": "Solo or with a team?",
+      "tieneIdea": "Do you already have an idea or do you need help finding one?"
+    },
+    "resultado": {
+      "title": "Your personalized plan",
+      "perfilEmprendedor": "Your entrepreneur profile",
+      "metaRecalibrada": "Your recalibrated goal",
+      "startupRecomendado": "Recommended startup",
+      "roadmap": "90-day roadmap",
+      "primerasTareas": "Your first 3 tasks",
+      "comenzar": "Start my journey!"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "ingresosTotal": "Total income this month",
+    "tareasPendientes": "Tasks pending today",
+    "streakActual": "Current streak",
+    "rachaManifestacion": "Manifestation streak",
+    "proyeccionGlobal": "Global projection",
+    "alertasActivas": "Active alerts",
+    "healthScore": "Health Score",
+    "misStartups": "My startups",
+    "nuevoStartup": "New startup"
+  },
+  "goals": {
+    "title": "Goals & Roadmap",
+    "nuevaMeta": "New goal",
+    "fases": {
+      "fundacion": "Foundation",
+      "primeros_ingresos": "First Revenue",
+      "sistemas": "Systems",
+      "escala": "Scale"
+    },
+    "tipoMeta": {
+      "grande": "Big goal",
+      "mensual": "Monthly",
+      "semanal": "Weekly"
+    },
+    "campos": {
+      "que": "What do you want to achieve?",
+      "como": "How will you measure it?",
+      "fecha": "Deadline",
+      "porQue": "Why is it important?",
+      "progreso": "% progress"
+    }
+  },
+  "tasks": {
+    "title": "Today's Tasks",
+    "generarTareas": "Generate tasks with AI",
+    "streak": "{{days}}-day streak",
+    "tipos": {
+      "comercial": "Sales",
+      "construccion": "Build",
+      "contenido": "Content",
+      "administracion": "Admin",
+      "aprendizaje": "Learning",
+      "estudio": "Study"
+    },
+    "dificultad": {
+      "facil": "Easy",
+      "medio": "Medium",
+      "dificil": "Hard"
+    },
+    "completadas": "{{done}} of {{total}} completed",
+    "sinTareas": "No tasks for today. Should we ask the Maestro to generate them?"
+  },
+  "finance": {
+    "title": "Finance",
+    "nuevoMovimiento": "New transaction",
+    "ingresos": "Revenue",
+    "gastos": "Expenses",
+    "ganancia": "Net profit",
+    "margen": "Margin",
+    "runway": "Runway",
+    "runwayMeses": "{{meses}} months",
+    "tipos": {
+      "ingreso": "Income",
+      "gasto": "Expense"
+    },
+    "categorias": {
+      "ventas": "Sales",
+      "servicios": "Services",
+      "otros_ingresos": "Other income",
+      "marketing": "Marketing",
+      "herramientas": "Tools & software",
+      "nomina": "Payroll",
+      "capacitacion": "Training",
+      "inventario": "Inventory",
+      "oficina": "Office",
+      "impuestos": "Taxes",
+      "otros_gastos": "Other expenses"
+    }
+  },
+  "crm": {
+    "title": "CRM",
+    "nuevoLead": "New lead",
+    "pipeline": {
+      "leadFrio": "Cold lead",
+      "contactado": "Contacted",
+      "interesado": "Interested",
+      "propuestaEnviada": "Proposal sent",
+      "cliente": "Client ✅"
+    },
+    "alertas": {
+      "sinMovimiento": "No movement {{dias}} days",
+      "propuestaSinRespuesta": "Proposal unanswered {{dias}} days",
+      "sinCompraReciente": "No recent purchase"
+    }
+  },
+  "inventory": {
+    "title": "Inventory",
+    "nuevoProducto": "New product",
+    "tipos": {
+      "fisico": "Physical",
+      "digital": "Digital",
+      "servicio": "Service"
+    },
+    "alertas": {
+      "stockBajo": "Low stock",
+      "sinMovimiento": "No movement 30+ days",
+      "margenNegativo": "Negative margin",
+      "productoEstrella": "Star product ⭐"
+    }
+  },
+  "marketing": {
+    "title": "Marketing",
+    "nuevoPost": "New post",
+    "nuevaCampana": "New campaign",
+    "canales": {
+      "instagram": "Instagram",
+      "tiktok": "TikTok",
+      "linkedin": "LinkedIn",
+      "facebook": "Facebook",
+      "twitter": "Twitter/X",
+      "youtube": "YouTube",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "google_ads": "Google Ads"
+    }
+  },
+  "team": {
+    "title": "Team",
+    "nuevoMiembro": "New member",
+    "roles": {
+      "empleado": "Employee",
+      "freelancer": "Freelancer",
+      "socio": "Partner"
+    },
+    "permisos": {
+      "soloTareas": "Tasks only",
+      "moduloCompleto": "Full module",
+      "todoStartup": "Full startup",
+      "accesoTotal": "Full access"
+    }
+  },
+  "capacitacion": {
+    "title": "Training",
+    "nuevoCurso": "New course",
+    "estados": {
+      "planeado": "Planned",
+      "en_progreso": "In progress",
+      "completado": "Completed",
+      "abandonado": "Abandoned"
+    },
+    "habilidades": {
+      "ventas": "Sales",
+      "diseno": "Design",
+      "programacion": "Programming",
+      "marketing": "Marketing",
+      "finanzas": "Finance",
+      "liderazgo": "Leadership",
+      "productividad": "Productivity",
+      "otro": "Other"
+    },
+    "inversionEducativa": "Educational investment",
+    "roiEstimado": "Estimated ROI",
+    "cursosActivos": "Active courses",
+    "sinCursos": "No courses registered yet. What do you want to learn?"
+  },
+  "manifestacion": {
+    "title": "Manifestation",
+    "afirmacionDel": "Affirmation of the day",
+    "loAfimoHoy": "I affirm this today ✓",
+    "saltar": "Skip for today",
+    "rachaActual": "Current streak",
+    "rachaManifestacion": "{{dias}} days manifesting",
+    "nuevaAfirmacion": "New affirmation",
+    "generarConIA": "Generate with AI",
+    "categorias": {
+      "dinero": "Money & abundance",
+      "determinacion": "Determination & discipline",
+      "exito": "Business success",
+      "mentalidad": "Growth mindset",
+      "enfoque": "Focus & clarity",
+      "personalizada": "Custom"
+    },
+    "promptDiario": "Ready to manifest your success today?",
+    "sinAfirmaciones": "No active affirmations. Add one or ask the Maestro to generate one for you."
+  },
+  "maestro": {
+    "title": "The Maestro",
+    "placeholder": "Message the Maestro...",
+    "creditosRestantes": "{{restantes}} credits remaining",
+    "creditosAgotados": "Credits exhausted. They renew on the 1st of next month.",
+    "pensando": "The Maestro is analyzing..."
+  },
+  "planes": {
+    "free": "Free",
+    "pro": "Pro",
+    "ceo": "CEO",
+    "actualizar": "Upgrade plan"
+  },
+  "startup": {
+    "nuevo": "New startup",
+    "nombre": "Startup name",
+    "tipo": "Type",
+    "descripcion": "Description",
+    "metaIngresos": "Income goal",
+    "fechaMeta": "Target date",
+    "digital": "Digital",
+    "fisico": "Physical"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm",
+    "back": "Back",
+    "search": "Search...",
+    "noResults": "No results",
+    "seeAll": "See all",
+    "close": "Close",
+    "add": "Add",
+    "create": "Create",
+    "update": "Update",
+    "required": "Required field",
+    "optional": "Optional",
+    "yes": "Yes",
+    "no": "No",
+    "days": "days",
+    "months": "months",
+    "of": "of",
+    "currency": "Currency",
+    "language": "Language",
+    "errorGeneral": "Something went wrong. Please try again."
+  }
+}
